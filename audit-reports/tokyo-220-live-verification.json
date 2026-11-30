@@ -1,10 +1,10 @@
 {
-  "run_utc": "2026-11-23T15:22:33.620843+00:00",
+  "run_utc": "2026-11-30T16:12:01.397212+00:00",
   "summary": {
     "pages": 220,
     "official_url_count": 144,
-    "external_urls_http_200": 92,
-    "urls_unknown_or_blocked": 52,
+    "external_urls_http_200": 88,
+    "urls_unknown_or_blocked": 56,
     "local_photos": 8,
     "live_webp_http_ok": 0,
     "hub_http": {
@@ -3450,21 +3450,15 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://shibuya.parco.jp/floor/": {
-          "http_status": 200,
-          "final_url": "https://shibuya.parco.jp/floor/",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": 404,
+          "reachability": "access_denied_or_not_found"
         },
         "https://shibuya.parco.jp/": {
-          "http_status": 200,
-          "final_url": "https://shibuya.parco.jp/",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": 404,
+          "reachability": "access_denied_or_not_found"
         }
       },
-      "external_source_all_http_200": true,
+      "external_source_all_http_200": false,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -5941,14 +5935,12 @@
           "reachability": "ok"
         },
         "https://www.tokyoeki-1bangai.co.jp/": {
-          "http_status": 200,
-          "final_url": "https://www.tokyoeki-1bangai.co.jp/",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "<urlopen error timed out>"
         }
       },
-      "external_source_all_http_200": true,
+      "external_source_all_http_200": false,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -6287,18 +6279,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyoeki-1bangai.co.jp/tokyocharacterstreet/": {
-          "http_status": 200,
-          "final_url": "https://www.tokyoeki-1bangai.co.jp/tokyocharacterstreet/",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "<urlopen error timed out>"
         },
         "https://www.tokyoeki-1bangai.co.jp/": {
-          "http_status": 200,
-          "final_url": "https://www.tokyoeki-1bangai.co.jp/",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "<urlopen error timed out>"
         },
         "https://www.jreast.co.jp/e/": {
           "http_status": 403,
