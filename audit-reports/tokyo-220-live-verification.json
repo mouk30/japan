@@ -1,10 +1,10 @@
 {
-  "run_utc": "2026-12-14T21:36:36.386584+00:00",
+  "run_utc": "2026-12-21T12:21:19.067291+00:00",
   "summary": {
     "pages": 220,
     "official_url_count": 144,
-    "external_urls_http_200": 86,
-    "urls_unknown_or_blocked": 58,
+    "external_urls_http_200": 88,
+    "urls_unknown_or_blocked": 56,
     "local_photos": 8,
     "live_webp_http_ok": 0,
     "hub_http": {
@@ -329,16 +329,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -363,12 +366,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/dh.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -393,12 +398,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -423,12 +430,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -453,12 +462,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/ticket/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -483,12 +494,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/ticket/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -514,16 +527,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -548,12 +564,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -579,16 +597,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -614,12 +635,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -644,12 +667,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/dh.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -675,8 +700,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -702,8 +728,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -728,12 +755,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/ticket/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -758,12 +787,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/dh.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -788,12 +819,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/dh.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -818,12 +851,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -849,16 +884,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/app.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -884,12 +922,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -914,12 +954,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -944,12 +986,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -975,12 +1019,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/standbypass.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1006,16 +1052,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/ticket/change/howto": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/change/howto.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1041,16 +1090,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/ticket/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/dh.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1075,12 +1127,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/hotel/topics/info/happy_entry.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1105,8 +1159,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/dh.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1131,12 +1186,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1161,12 +1218,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1191,12 +1250,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1221,12 +1282,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1251,12 +1314,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1281,12 +1346,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1311,12 +1378,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1341,12 +1410,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/special/en/fantasysprings/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1371,12 +1442,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1401,12 +1474,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/special/en/fantasysprings/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1431,12 +1506,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/special/en/fantasysprings/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1461,12 +1538,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1491,12 +1570,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1521,12 +1602,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/disneypremieraccess": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -1746,8 +1829,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/ginza.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -2061,14 +2145,12 @@
           "reachability": "ok"
         },
         "https://www.loft.co.jp/shop_list/index.php?area=area_tokyo": {
-          "http_status": 200,
-          "final_url": "https://www.loft.co.jp/shop_list/index.php?area=area_tokyo",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
-      "external_source_all_http_200": true,
+      "external_source_all_http_200": false,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -2090,8 +2172,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/shinjuku/shops/mainfloor1.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -2116,8 +2199,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/shinjuku/shops/mainfloorB1.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -2142,8 +2226,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/shinjuku/shops.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -2175,8 +2260,9 @@
           "reachability": "ok"
         },
         "https://www.mistore.jp/store/shinjuku.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -2453,14 +2539,12 @@
           "reachability": "ok"
         },
         "https://www.loft.co.jp/shop_list/index.php?area=area_tokyo": {
-          "http_status": 200,
-          "final_url": "https://www.loft.co.jp/shop_list/index.php?area=area_tokyo",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
-      "external_source_all_http_200": true,
+      "external_source_all_http_200": false,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -2601,8 +2685,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.muji.com/jp/ja/shop/detail/046604": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -2627,12 +2712,16 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.muji.com/jp/ja/shop/detail/046604": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://shop.muji.com/jp/ginza/en/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://shop.muji.com/jp/ginza/en/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         }
       },
       "external_source_all_http_200": false,
@@ -2657,12 +2746,16 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.muji.com/jp/ja/shop/detail/046604": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://shop.muji.com/jp/ginza/en/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://shop.muji.com/jp/ginza/en/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         }
       },
       "external_source_all_http_200": false,
@@ -2687,12 +2780,16 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.muji.com/jp/ja/shop/detail/046604": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://shop.muji.com/jp/ginza/en/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://shop.muji.com/jp/ginza/en/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         }
       },
       "external_source_all_http_200": false,
@@ -2776,11 +2873,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.narita-airport.jp/en/access/train/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://www.narita-airport.jp/en/access/train/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         }
       },
-      "external_source_all_http_200": false,
+      "external_source_all_http_200": true,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -2831,8 +2931,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/nihombashi.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -3008,8 +3109,8 @@
       "external_sources_http": {
         "https://www.kotsu.metro.tokyo.jp/eng/services/streetcar.html": {
           "http_status": 200,
-          "final_url": "https://www.kotsu.metro.tokyo.jp/eng/services/streetcar.html",
-          "content_type": "text/html",
+          "final_url": "https://www.kotsu.metro.tokyo.jp/eng/",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
@@ -3077,7 +3178,7 @@
       "external_sources_http": {
         "https://www.tokyo-skytree.jp/en/access/": {
           "http_status": 200,
-          "final_url": "https://en.tokyo-skytree.jp/access/",
+          "final_url": "https://www.tokyo-skytree.jp/access/",
           "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
@@ -3114,7 +3215,7 @@
         "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/otemachi.html": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/otemachi.html",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
@@ -3280,14 +3381,12 @@
           "reachability": "ok"
         },
         "https://www.loft.co.jp/shop_list/index.php?area=area_tokyo": {
-          "http_status": 200,
-          "final_url": "https://www.loft.co.jp/shop_list/index.php?area=area_tokyo",
-          "content_type": "text/html; charset=utf-8",
-          "valid_webp_header": null,
-          "reachability": "ok"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
-      "external_source_all_http_200": true,
+      "external_source_all_http_200": false,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -3694,14 +3793,14 @@
         "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
         "https://www.kotsu.metro.tokyo.jp/eng/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         }
@@ -3730,14 +3829,14 @@
         "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
         "https://www.kotsu.metro.tokyo.jp/eng/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         }
@@ -3766,14 +3865,14 @@
         "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
         "https://www.kotsu.metro.tokyo.jp/eng/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         }
@@ -3802,14 +3901,14 @@
         "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
         "https://www.kotsu.metro.tokyo.jp/eng/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         }
@@ -3838,14 +3937,14 @@
         "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/subway_stations/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         },
         "https://www.kotsu.metro.tokyo.jp/eng/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         }
@@ -4190,12 +4289,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -4400,12 +4501,14 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/hotel/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.co.jp/en/tdr/access": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -4431,16 +4534,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tdr/resortline.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.co.jp/en/tdr/access": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.co.jp/en/tdl/access": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -4466,16 +4572,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/ticket/change/howto.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdl/ticket/purchase.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -4501,16 +4610,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tds/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/special/en/fantasysprings/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tdr/guide/app_service/standbypass.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -4536,16 +4648,19 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.tokyodisneyresort.jp/en/tds/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.jp/en/tds/ticket/purchase": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.tokyodisneyresort.co.jp/en/tdr/access": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
@@ -5017,8 +5132,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/ginza.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.gotokyo.org/en/spot/678/index.html": {
           "http_status": 200,
@@ -5547,8 +5663,11 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.narita-airport.jp/en/access/train/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://www.narita-airport.jp/en/access/train/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         },
         "https://www.jreast.co.jp/multi/en/nex/": {
           "http_status": 403,
@@ -5577,15 +5696,21 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.narita-airport.jp/en/access/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://www.narita-airport.jp/en/access/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         },
         "https://www.narita-airport.jp/en/access/train/": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": 200,
+          "final_url": "https://www.narita-airport.jp/en/access/train/",
+          "content_type": "text/html; charset=utf-8",
+          "valid_webp_header": null,
+          "reachability": "ok"
         }
       },
-      "external_source_all_http_200": false,
+      "external_source_all_http_200": true,
       "live_photo_http": null,
       "official_conditions_individually_verified": false,
       "live_browser_render_checked": false
@@ -5929,8 +6054,9 @@
       "status": "missing_unique_verified_photo",
       "external_sources_http": {
         "https://www.mistore.jp/store/shinjuku.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         },
         "https://www.gotokyo.org/en/see-and-do/shopping/index.html": {
           "http_status": 200,
@@ -6226,7 +6352,7 @@
         "https://www.kotsu.metro.tokyo.jp/eng/maps/subway/": {
           "http_status": 200,
           "final_url": "https://www.kotsu.metro.tokyo.jp/eng/maps/subway/",
-          "content_type": "text/html",
+          "content_type": "text/html; charset=utf-8",
           "valid_webp_header": null,
           "reachability": "ok"
         }
@@ -6553,8 +6679,9 @@
           "reachability": "ok"
         },
         "https://www.tokyodisneyresort.jp/en/ticket/index.html": {
-          "http_status": 403,
-          "reachability": "access_denied_or_not_found"
+          "http_status": null,
+          "reachability": "unknown_network_error",
+          "error": "The read operation timed out"
         }
       },
       "external_source_all_http_200": false,
